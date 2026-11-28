@@ -72,7 +72,7 @@ flowchart LR
 - Jenkins jobs build, test, and deploy on every push, authenticated with a Vercel token
 - Removed manual release steps
 
-### ⚛️ React Quiz App — Docker · Nginx · Kubernetes · AWS
+### ⚛️ [React Quiz App](https://github.com/huzaifaaa17/react-k8s-aws-docker) — Docker · Nginx · Kubernetes · AWS
 ```mermaid
 flowchart LR
     R[⚛️ React Quiz App] --> D[🐳 Docker + Nginx]
@@ -93,6 +93,7 @@ flowchart LR
 - Provisioned a **VPC** with **S3 + DynamoDB** for remote state
 
 ### 🐳 Dockerized Node.js Application
+🐙 Docker Hub: [my-node-app](https://hub.docker.com/repository/docker/hayze19/my-node-app) · [playwithdocker](https://hub.docker.com/repository/docker/hayze19/playwithdocker/general)  
 
 - Packaged a custom Node.js app into its own Docker image from scratch
 - Built and tested on Play With Docker, covering **images, volumes, and containers**
