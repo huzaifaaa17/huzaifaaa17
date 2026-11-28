@@ -93,7 +93,6 @@ flowchart LR
 - Provisioned a **VPC** with **S3 + DynamoDB** for remote state
 
 ### 🐳 Dockerized Node.js Application
-📓 Notes: [Docker-Notes](https://github.com/huzaifaaa17/Docker-Notes)
 
 - Packaged a custom Node.js app into its own Docker image from scratch
 - Built and tested on Play With Docker, covering **images, volumes, and containers**
