@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Muhammad%20Huzaifa&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DevOps%20Engineer%20%7C%20Cloud%20Infrastructure%20%26%20CI%2FCD%20Automation&descAlignY=60&descSize=18" width="100%" alt="header" />
+<h1>Muhammad Huzaifa</h1>
+<h3>DevOps Engineer | Cloud Infrastructure &amp; CI/CD Automation</h3>
+
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=00D9FF&center=true&vCenter=true&width=720&lines=CS+Undergrad+%40+PUCIT%2C+Lahore;AWS+%7C+Terraform+%7C+Ansible;Docker+%7C+Kubernetes+%7C+Nginx;Jenkins+%7C+GitHub+Actions+%7C+Prometheus+%7C+Grafana;Build.+Automate.+Break.+Debug.+Learn.+Repeat." alt="Typing SVG" />
@@ -129,6 +131,5 @@ flowchart LR
 
 *"Build. Automate. Break. Debug. Learn. Repeat."* 🚀
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="footer" />
 
 </div>
