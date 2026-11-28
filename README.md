@@ -55,7 +55,7 @@ PUCIT Computer Science undergraduate focused on DevOps and cloud infrastructure.
 
 ## 🚀 Projects
 
-### 🎨 Palette Forge — CI/CD Pipeline
+### 🎨 [Palette Forge](https://github.com/huzaifaaa17/Palette-Forge) — CI/CD Pipeline
 Every push to `main` is built, tested, and deployed automatically.
 
 ```mermaid
@@ -87,12 +87,14 @@ flowchart LR
 - Provisioned an **EC2** instance, installed kubectl and minikube, and deployed to Kubernetes
 - Created services/pods, configured inbound ports, and verified the live end-to-end connection
 
-### 🏗️ Terraform on AWS — IaC Progression
+### 🏗️ [Terraform on AWS](https://github.com/huzaifaaa17/ec2_using_terraform) — IaC Progression
 - Provisioned EC2 with **variables, locals, conditionals**, and `depends_on` for explicit ordering
 - Built **custom modules** and used **workspaces** for dev/stage isolation
 - Provisioned a **VPC** with **S3 + DynamoDB** for remote state
 
 ### 🐳 Dockerized Node.js Application
+📓 Notes: [Docker-Notes](https://github.com/huzaifaaa17/Docker-Notes)
+
 - Packaged a custom Node.js app into its own Docker image from scratch
 - Built and tested on Play With Docker, covering **images, volumes, and containers**
 
