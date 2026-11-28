@@ -72,10 +72,10 @@ flowchart LR
 - Jenkins jobs build, test, and deploy on every push, authenticated with a Vercel token
 - Removed manual release steps
 
-### ⚛️ [React Quiz App](https://github.com/huzaifaaa17/react-k8s-aws-docker) — Docker · Nginx · Kubernetes · AWS
+### ⚛️ [React App](https://github.com/huzaifaaa17/react-k8s-aws-docker) — Docker · Nginx · Kubernetes · AWS
 ```mermaid
 flowchart LR
-    R[⚛️ React Quiz App] --> D[🐳 Docker + Nginx]
+    R[⚛️ React App] --> D[🐳 Docker + Nginx]
     D --> K[☸️ Minikube + kubectl]
     K --> S[Service + Pods<br/>inbound ports]
     S --> E[☁️ AWS EC2]
